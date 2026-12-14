@@ -1,5 +1,5 @@
 ## Description
-<!-- Briefly describe what this PR changes and why -->
+Added repository governance configurations including Dependabot dependency scanning, a structured YAML bug report form, and a default pull request template.
 
 ## Verification Checklist
 - [ ] Tested changes locally or via CI
