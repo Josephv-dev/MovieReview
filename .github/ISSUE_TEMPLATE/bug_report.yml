@@ -1,0 +1,25 @@
+name: Bug Report
+description: File a reproducible bug report with environment details
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior clearly.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity Level
+      options:
+        - Low (Minor UI or doc issue)
+        - Medium (Feature degraded)
+        - High (Crash or data error)
+    validations:
+      required: true
